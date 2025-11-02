@@ -180,7 +180,7 @@ class NotificationForm(forms.ModelForm):
             attrs={
                 "class": "form-control h-100",
                 "id": "slack_hook_url",
-                "placeholder": "",
+                "placeholder": "https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX",
             },
             render_value=True
         ))
